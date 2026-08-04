@@ -8,7 +8,7 @@ describe("ProfileSummary Component", () => {
     render(<ProfileSummary />);
 
     // Assert highlights exist
-    expect(screen.getByText("4+ Years")).toBeInTheDocument();
+    expect(screen.getByText("5+ Years")).toBeInTheDocument();
     expect(screen.getByText("Data Security")).toBeInTheDocument();
     expect(screen.getByText("High Performance")).toBeInTheDocument();
   });
