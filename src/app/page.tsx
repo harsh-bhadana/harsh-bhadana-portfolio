@@ -55,14 +55,14 @@ export default function Home() {
           <div className="flex items-center space-x-2">
             <span className="h-2 w-2 rounded-full bg-indigo-600 animate-pulse" />
             <span className="text-[10px] font-mono text-zinc-400 uppercase tracking-widest">
-              Design & Development Portfolio
+              Frontend Engineering Portfolio
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-black text-zinc-950 tracking-tight uppercase font-sans">
             Harsh Bhadana
           </h1>
           <p className="text-xs md:text-sm font-mono font-bold text-indigo-600 uppercase tracking-wider">
-            Senior Frontend Developer
+            Frontend Developer | Next.js & React.js Specialist
           </p>
         </div>
 
@@ -81,7 +81,7 @@ export default function Home() {
           </div>
           <div className="flex items-center space-x-2.5 bg-white border border-zinc-200 px-3 py-2 rounded-xl text-zinc-650">
             <MapPin size={13} className="text-indigo-600" />
-            <span>Faridabad, HR, India</span>
+            <span>Faridabad, Haryana, India</span>
           </div>
           <a
             href="https://github.com/harsh-bhadana"
@@ -90,16 +90,16 @@ export default function Home() {
             className="flex items-center space-x-2.5 bg-white hover:bg-zinc-50 border border-zinc-200 px-3 py-2 rounded-xl text-zinc-650 hover:text-zinc-900 transition-colors"
           >
             <GithubIcon size={13} className="text-indigo-600" />
-            <span>github/harsh-bhadana</span>
+            <span>github.com/harsh-bhadana</span>
           </a>
           <a
-            href="https://linkedin.com/in/harsh-bhadana"
+            href="https://linkedin.com/in/harsh-bhadana-2a1793231"
             target="_blank"
             rel="noreferrer"
             className="flex items-center space-x-2.5 bg-white hover:bg-zinc-50 border border-zinc-200 px-3 py-2 rounded-xl text-zinc-650 hover:text-zinc-900 transition-colors"
           >
             <LinkedinIcon size={13} className="text-indigo-600" />
-            <span>linkedin/harsh-bhadana</span>
+            <span>linkedin.com/in/harsh-bhadana</span>
           </a>
         </div>
       </header>
