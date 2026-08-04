@@ -7,7 +7,7 @@ export default function ProfileSummary() {
   const highlights = [
     {
       icon: <Award className="text-primary" size={16} />,
-      title: "4+ Years",
+      title: "5+ Years",
       desc: "Professional experience",
     },
     {
@@ -25,23 +25,33 @@ export default function ProfileSummary() {
   const skillCategories = [
     {
       title: "Frameworks & State",
-      skills: ["Next.js (App Router, Server Actions)", "React.js", "Redux Toolkit", "Context API"],
+      skills: [
+        "Next.js (App Router, Server Actions, PPR)",
+        "React.js",
+        "Redux Toolkit",
+        "Zustand",
+        "Context API",
+      ],
     },
     {
       title: "Languages & Styling",
       skills: [
         "TypeScript",
         "JavaScript (ES6+)",
+        "HTML5 / CSS3",
         "Tailwind CSS",
-        "Responsive Design",
+        "Framer Motion",
         "Accessibility (WCAG)",
       ],
     },
     {
       title: "Security & Cloud",
       skills: [
-        "Firebase (Auth, Realtime DB, Cloud Functions)",
+        "Firebase (Realtime, Firestore, Auth)",
+        "MongoDB",
+        "NextAuth v5",
         "REST APIs",
+        "Web Crypto API",
         "CSP Headers",
         "Hash Validation",
       ],
@@ -50,8 +60,11 @@ export default function ProfileSummary() {
       title: "Performance & Tools",
       skills: [
         "Core Web Vitals",
-        "Code Splitting",
-        "Lazy Loading",
+        "SSR/SSG & ISR",
+        "Vitest",
+        "React Testing Library",
+        "GitHub Actions CI",
+        "Docker",
         "Git/GitHub",
         "Vercel",
         "Google Analytics",
@@ -67,10 +80,10 @@ export default function ProfileSummary() {
           Professional Profile
         </h3>
         <p className="text-sm text-zinc-600 leading-relaxed font-sans">
-          Frontend Developer specializing in building high-performance dashboards, responsive web
-          architectures, and secure client-side applications. Committed to clean code, modular
-          design, and robust code standardization to deliver maintainable, highly accessible, and
-          pixel-perfect digital experiences.
+          Frontend Developer with 5 years of experience architecting secure, high-performance web
+          applications, enterprise dashboards, and real-time platforms using Next.js, React.js,
+          Redux Toolkit, and Firebase. Focused on cryptographic payload validation, strict Content
+          Security Policy (CSP) hardening, shared authentication, and modern App Router workflows.
         </p>
       </div>
 
@@ -95,7 +108,7 @@ export default function ProfileSummary() {
       {/* Skills Grid */}
       <div className="space-y-4">
         <h3 className="text-sm font-mono uppercase text-zinc-400 tracking-wider">
-          Skills Inventory
+          Skills & Stack
         </h3>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
