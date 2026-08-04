@@ -123,7 +123,7 @@ export default function Home() {
           {/* Core Competency Metric Progress Bars */}
           <div className="premium-card rounded-2xl p-5 border border-zinc-200 bg-white space-y-4 shadow-sm">
             <h3 className="text-xs font-mono font-bold uppercase text-zinc-400 border-b border-zinc-100 pb-2">
-              Technology Foundations
+              Core Expertise
             </h3>
 
             <div className="space-y-3.5">
@@ -171,9 +171,7 @@ export default function Home() {
         <div className="lg:col-span-3 space-y-8">
           {/* Career timeline */}
           <div className="space-y-4">
-            <h2 className="text-xs font-mono uppercase text-zinc-400 tracking-wider">
-              Work History Timeline
-            </h2>
+            <h2 className="text-xs font-mono uppercase text-zinc-400 tracking-wider">Experience</h2>
             <ErrorBoundary>
               <ExperienceTimeline />
             </ErrorBoundary>
