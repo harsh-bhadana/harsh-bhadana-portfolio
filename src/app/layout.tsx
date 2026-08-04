@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Harsh Bhadana | Senior Frontend Engineer & Dashboard Architect",
+  title: "Harsh Bhadana | Frontend Developer — Next.js & React.js",
   description:
-    "Portfolio of Harsh Bhadana, a Frontend Developer with 4+ years of experience designing and building performant dashboards, real-time bidding systems, and secure web architectures using Next.js, Redux, and Firebase.",
+    "Portfolio of Harsh Bhadana, a Frontend Developer with 5 years of experience building secure, high-performance dashboards, real-time bidding platforms, and web applications using Next.js, React.js, Redux Toolkit, and Firebase.",
   keywords: [
     "Harsh Bhadana",
     "Frontend Developer",
