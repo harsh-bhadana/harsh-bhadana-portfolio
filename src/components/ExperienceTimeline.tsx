@@ -76,13 +76,24 @@ export default function ExperienceTimeline() {
     },
 
     {
+      id: "education-du",
+      type: "education",
+      role: "Bachelor of Commerce (B.Com)",
+      company: "Dyal Singh College (Evening), University of Delhi",
+      period: "2018 – 2021",
+      description:
+        "Completed undergraduate studies in commerce while building a foundation in web development and frontend engineering.",
+      achievements: [],
+      skills: ["Commerce", "Web Fundamentals"],
+    },
+    {
       id: "professional-development",
       type: "work",
       role: "Mentorship & Engineering Standards",
-      company: "Professional Development & Open Source",
+      company: "Leadership & Open Source",
       period: "Ongoing",
       description:
-        "Mentoring junior developers, driving refactoring initiatives, and advocating for modern development standards.",
+        "Mentoring junior developers, driving refactoring initiatives, and advocating for modern frontend standards.",
       achievements: [
         {
           text: "Mentored 3+ junior frontend developers, conducting code reviews and pair programming sessions to elevate code quality.",
@@ -108,9 +119,7 @@ export default function ExperienceTimeline() {
     <div className="space-y-6">
       {/* Skill Filters */}
       <div className="space-y-2">
-        <span className="text-[10px] font-mono text-zinc-400 uppercase block">
-          Filter timeline records by competency
-        </span>
+        <span className="text-[10px] font-mono text-zinc-400 uppercase block">Filter by skill</span>
         <div className="flex flex-wrap gap-1.5">
           {allSkills.map((skill) => (
             <button
@@ -196,7 +205,7 @@ export default function ExperienceTimeline() {
                       >
                         <div className="pt-4 border-t border-zinc-100 mt-3 space-y-2">
                           <span className="text-[10px] font-mono text-zinc-400 uppercase block">
-                            Core Deliverables
+                            Key Impact
                           </span>
                           <div className="space-y-2">
                             {item.achievements.map((ach, idx) => (
