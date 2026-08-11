@@ -162,7 +162,7 @@ export default function BiddingSimulator() {
 
     const timeStr = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     const payloadObj = {
-      bidder: "Anonymous Recruiter",
+      bidder: "Guest",
       amount: amount,
       timestamp: timeStr,
       clientToken: "secure_client_token_2026",
@@ -178,7 +178,7 @@ export default function BiddingSimulator() {
       setTimeout(() => {
         const newLog: BidLog = {
           id: Math.random().toString(),
-          bidder: "You (Recruiter)",
+          bidder: "You",
           amount: amount,
           timestamp: timeStr,
           hash: fullHash.substring(0, 16) + "...",
@@ -208,10 +208,10 @@ export default function BiddingSimulator() {
       <div className="px-5 py-4 border-b border-zinc-100 flex items-center justify-between">
         <div>
           <h3 className="text-xs font-mono uppercase text-zinc-400 tracking-wider">
-            Automotive Auction Module
+            Live Auction Demo
           </h3>
           <p className="text-sm font-semibold text-zinc-900 mt-0.5">
-            Royal Enfield Interactive Pricing Showcase
+            Real-Time Bike Auction
           </p>
         </div>
         <div className="flex items-center space-x-1.5 text-[10px] text-zinc-400 font-mono">
@@ -351,7 +351,7 @@ export default function BiddingSimulator() {
         <div className="md:col-span-2 p-5 flex flex-col overflow-hidden h-full">
           <div className="text-[10px] font-mono uppercase text-zinc-400 border-b border-zinc-100 pb-2 mb-2 flex justify-between items-center">
             <span>Verified Offers Log</span>
-            <span>Client SSL</span>
+            <span>Web Crypto</span>
           </div>
 
           <div className="flex-1 overflow-y-auto space-y-2 pr-1">

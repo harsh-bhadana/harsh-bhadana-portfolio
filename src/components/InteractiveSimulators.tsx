@@ -37,9 +37,9 @@ export default function InteractiveSimulators() {
             <Cpu size={16} className="animate-pulse" />
           </div>
           <div>
-            <h3 className="text-sm font-bold text-zinc-850">Interactive Telemetry Showcases</h3>
+            <h3 className="text-sm font-bold text-zinc-850">Interactive Sandboxes</h3>
             <p className="text-[10px] font-mono text-zinc-400 uppercase mt-0.5">
-              Click to deploy live sandbox environments
+              Click to explore live demos
             </p>
           </div>
         </div>
@@ -61,11 +61,11 @@ export default function InteractiveSimulators() {
         <div className="flex items-center space-x-3 text-zinc-700">
           <Cpu size={14} className="text-indigo-600 animate-spin-slow" />
           <span className="text-xs font-mono font-bold uppercase tracking-wider">
-            Interactive Telemetry Showcases
+            Interactive Sandboxes
           </span>
         </div>
         <div className="flex items-center space-x-2">
-          <span className="text-[9px] font-mono text-zinc-400">Collapse Sandbox</span>
+          <span className="text-[9px] font-mono text-zinc-400">Hide Demos</span>
           <ChevronUp size={15} className="text-zinc-400 group-hover:text-zinc-650" />
         </div>
       </button>
