@@ -108,7 +108,7 @@ export default function ProjectsCatalog() {
       id: "clicks",
       title: "Clicks — Photography Showcase",
       description:
-        "A minimal, immersive, and premium photography gallery designed to showcase personal photography through a horizontal interactive grid slider. Built with a 'content-first' philosophy, high-performance animations, fluid slide transitions, and a sophisticated dark aesthetic.",
+        "A minimal, content-first photography gallery featuring an animated toroidal grid slider, smooth Framer Motion transitions, and a distraction-free lightbox.",
       status: "Production",
       deployUrl: "https://clicks-nine.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/clicks",
@@ -130,19 +130,19 @@ export default function ProjectsCatalog() {
         {
           name: "Diagonal Morphing",
           description:
-            "Diagonal movements temporarily morph grid cells into circles and scale them down to 0.707 of their size to slide collision-free.",
+            "Diagonal shifts temporarily morph grid cells into circles and scale them down (~71%, 1/√2) so they glide collision-free.",
           badge: "Diagonal Shift",
         },
         {
           name: "Pulsating Ambient Glows",
           description:
-            "Colorful background glows (Purple/Blue, Emerald/Teal, Rose/Amber) that expand and brighten during active shifts and fade out completely when idle.",
+            "Subtle background glows (Purple/Blue, Emerald/Teal, Rose/Amber) that expand during active shifts and fade out when idle.",
           badge: "Framer Motion",
         },
         {
           name: "Immersive Full-Screen Lightbox",
           description:
-            "A minimal photo overlay stripped of metadata clutter, featuring full-screen imagery, keyboard/navigation controls, and custom interactive cursor support.",
+            "A minimal photo overlay stripped of metadata clutter, featuring full-screen imagery, keyboard navigation, and a custom cursor.",
           badge: "Lightbox / UX",
         },
       ],
@@ -152,9 +152,9 @@ export default function ProjectsCatalog() {
     },
     {
       id: "whatnow",
-      title: "WhatNow — Content Recommendation",
+      title: "WhatNow — AI Movie & Show Recommendation Engine",
       description:
-        "An incredibly fast, highly personalized content recommendation platform. Features a frictionless Tinder-style Swipe Tuner and a hybrid AI pipeline with collaborative filtering to precisely calibrate your taste profile.",
+        "A personalized recommendation app built with Next.js (App Router), MongoDB, and Gemini 2.0 Flash—combining collaborative filtering aggregations with structured AI scoring and match rationales.",
       status: "Beta",
       deployUrl: "https://whatnow-swart.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/whatnow",
@@ -167,30 +167,31 @@ export default function ProjectsCatalog() {
         "MongoDB Aggregation",
         "NextAuth v5",
         "Zustand",
+        "Docker / CI",
       ],
       features: [
         {
-          name: "Tinder-Style Swipe Tuner",
+          name: "Swipe Preference Tuner",
           description:
-            "A frictionless, mobile-first preference tuner. Swipe media cards right or left to instantly calibrate the AI's understanding of your taste profile.",
+            "A mobile-first Framer Motion card-swipe tuner backed by Zustand to quickly calibrate your taste profile.",
           badge: "Framer Motion / Zustand",
         },
         {
           name: "Collaborative AI Filtering",
           description:
-            "Analyzes your entire watch history and matches you with other users who share your specific taste profile via a robust MongoDB aggregation pipeline.",
+            "Analyzes watch history and matches users with similar taste profiles through a MongoDB aggregation pipeline.",
           badge: "MongoDB Aggregation",
         },
         {
           name: "Automated Benchmark Curation",
           description:
-            "A background Vercel Cron job queries Gemini AI weekly for a fresh, highly polarizing set of benchmark movies to ensure high-quality signal data.",
+            "A weekly Vercel Cron job queries Gemini AI for a high-signal set of benchmark movies to keep recommendations sharp.",
           badge: "Vercel Cron",
         },
         {
-          name: "Dynamic OTT Badging & Insights",
+          name: "Dynamic OTT Tagging & Insights",
           description:
-            "Every recommendation includes AI-generated personalized justifications, and is instantly badged with streaming availability powered by JustWatch integration.",
+            "Every recommendation includes AI-generated match rationales and is tagged with streaming availability via JustWatch.",
           badge: "Gemini / JustWatch",
         },
       ],
@@ -208,9 +209,9 @@ export default function ProjectsCatalog() {
     <div className="space-y-4">
       <div className="flex justify-between items-center">
         <h2 className="text-xs font-mono uppercase text-zinc-400 tracking-wider">
-          Featured Engineering Projects
+          Featured Projects
         </h2>
-        <span className="text-[10px] font-mono text-zinc-350">Scale: Extensible Framework</span>
+        <span className="text-[10px] font-mono text-zinc-350">{projectsData.length} Projects</span>
       </div>
 
       <div className="space-y-4">
