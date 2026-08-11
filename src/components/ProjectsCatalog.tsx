@@ -56,7 +56,7 @@ export default function ProjectsCatalog() {
       id: "next-labs",
       title: "NextJS Labs",
       description:
-        "A high-performance laboratory for experimental Next.js 15/16 and React 19 specimens. This project isolates advanced architectural patterns, concurrent rendering APIs, and server-side optimization techniques.",
+        "An 18-specimen engineering showcase exploring Next.js 16 and React 19 capabilities—including Server Actions, Partial Prerendering (PPR), Parallel/Intercepting Routes, URL-driven searchParams tables, JWT rotation interceptors, and Edge Runtime RSC.",
       status: "Live Specimen Lab",
       deployUrl: "https://next-labs-one.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/next-labs",
@@ -82,7 +82,7 @@ export default function ProjectsCatalog() {
           badge: "useTransition",
         },
         {
-          name: "Streaming checkout Wizard",
+          name: "Streaming Checkout Wizard",
           description:
             "A 4-step progressive wizard eliminating local useState completely by orchestrating useFormStatus and useActionState server hooks.",
           badge: "useActionState",
@@ -96,13 +96,13 @@ export default function ProjectsCatalog() {
         {
           name: "Granular Directive Caching",
           description:
-            'Explores Next.js\'s experimental "use cache" directive to apply granular component-level and fetch-level cache duration profiles.',
+            'Explores the experimental "use cache" directive in Next.js to apply granular component-level and fetch-level cache duration profiles.',
           badge: "use cache",
         },
       ],
       iconType: "beaker",
       launchLabel: "Launch Lab",
-      featuresLabel: "Experimental Specimens (Live in Lab)",
+      featuresLabel: "Highlighted Specimens (18 Total Live)",
     },
     {
       id: "clicks",
