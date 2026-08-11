@@ -29,34 +29,34 @@ export default function ExperienceTimeline() {
       id: "tcz-digital",
       type: "work",
       role: "Frontend Developer (Senior Associate – Technology)",
-      company: "TCZ Digital Pvt. Ltd. (Royal Enfield Projects)",
-      period: "Dec 2021 – Present",
+      company: "TCZ Digital Pvt. Ltd. (Royal Enfield & Somani Projects)",
+      period: "Dec 2021 – Present (5 yrs)",
       description:
-        "Designed and built performance-focused frontend architectures, real-time bidding networks, and secure APIs for Royal Enfield.",
+        "Intern (Dec 2021) → Associate – Technology (Mar 2022) → Senior Associate – Technology (Apr 2025). Building secure, high-performance frontend systems for Royal Enfield and Somani.",
       achievements: [
         {
-          text: "Architected Royal Enfield internal dashboard from scratch using Next.js App Router, Redux Toolkit, and Firebase, implementing code splitting, lazy loading, and dynamic imports to improve performance.",
-          metric: "Core Web Vitals",
+          text: "Architected the Royal Enfield internal bidding & operations dashboard from scratch using Next.js App Router, Redux Toolkit, and Firebase, establishing reusable UI component patterns.",
+          metric: "Architecture",
         },
         {
-          text: "Designed a secure real-time bidding network for bikes with live synchronization via Firebase, optimizing render cycles with custom React hooks.",
-          metric: "Real-time Sync",
+          text: "Engineered a live motorcycle bidding platform with Firebase real-time listeners to synchronize bid updates across concurrent sessions.",
+          metric: "Real-Time Sync",
         },
         {
-          text: "Hardened payload transmission security by establishing client-server Hash Validation protocols (SHA-256).",
+          text: "Implemented cryptographic hash validation (SHA-256) across API payloads and responses to verify data integrity.",
           metric: "Payload Integrity",
         },
         {
-          text: "Mitigated XSS and clickjacking attacks using strict Content Security Policy (CSP) headers.",
-          metric: "Security Hardened",
+          text: "Enforced strict Content Security Policy (CSP) headers to mitigate XSS and clickjacking vulnerabilities.",
+          metric: "CSP Hardened",
         },
         {
-          text: "Integrated Ride Sure platform shared authentication (OAuth SSO) with advanced error handling and automatic retry logic.",
-          metric: "OAuth & SSO",
+          text: "Integrated the Ride Sure web platform into the Royal Enfield ecosystem with shared authentication and Google Analytics event tracking.",
+          metric: "Shared Auth",
         },
         {
-          text: "Standardized UI architecture across layouts by publishing reusable component guidelines and custom hooks.",
-          metric: "Code Standardization",
+          text: "Built Somani's interactive shipment tracking and logistics dashboard using React.js and Redux, streamlining REST API payloads to reduce redundant fetches.",
+          metric: "API Optimization",
         },
       ],
       skills: [
@@ -69,38 +69,9 @@ export default function ExperienceTimeline() {
         "Hash Validation",
         "Google Analytics",
         "REST APIs",
-        "OAuth",
-        "Code Splitting",
-        "Lazy Loading",
-        "React Hooks",
-      ],
-    },
-    {
-      id: "somani",
-      type: "work",
-      role: "Frontend Engineer (Contract)",
-      company: "Somani (Shipment Tracking Dashboard)",
-      period: "2021",
-      description:
-        "Developed and optimized dashboard platforms tracking complex shipping routes and cargo metrics.",
-      achievements: [
-        {
-          text: "Developed a reusable React + Redux visualization component library to standardize dashboard charts and reduce development friction.",
-          metric: "Visualization Library",
-        },
-        {
-          text: "Engineered responsive data visualization modules using React, Redux, and lightweight SVGs.",
-          metric: "SVG Charts",
-        },
-      ],
-      skills: [
-        "React.js",
-        "Redux",
+        "Shared Auth",
         "Data Visualization",
-        "API Optimization",
-        "JavaScript (ES6+)",
-        "CSS3",
-        "SVG Layouts",
+        "React Hooks",
       ],
     },
 
