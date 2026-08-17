@@ -127,21 +127,21 @@ export default function GithubPulseClient({
         type: "pr",
         repo: "royal-enfield-bidding-app",
         message: "Merged Pull Request #14: Secure SHA-256 payload verification check",
-        time: "1 Day ago",
+        time: "1 day ago",
       },
       {
         id: "act-3",
         type: "repo",
         repo: "somani-shipment-dashboard",
         message: "Created repository (Next.js, Redux, custom SVG route map)",
-        time: "3 Days ago",
+        time: "3 days ago",
       },
       {
         id: "act-4",
         type: "commit",
         repo: "harsh-bhadana-portfolio",
         message: "Migrated caching headers to Next.js 16 cacheComponents spec",
-        time: "4 Days ago",
+        time: "4 days ago",
         branch: "main",
       },
     ]);
@@ -220,7 +220,7 @@ export default function GithubPulseClient({
     } catch (err) {
       const errorMessage = err instanceof Error ? err.message : String(err);
       console.warn("GitHub Fetch Error, loading fallback:", errorMessage);
-      setError("Showing sandbox activity log.");
+      setError("Showing sample activity (GitHub API unavailable).");
       setWeeks(generateFallbackWeeks());
       setTotalContributions(182);
       loadMockActivities();
@@ -279,7 +279,7 @@ export default function GithubPulseClient({
       <div className="space-y-2">
         <div className="flex justify-between items-baseline">
           <span className="text-[10px] font-mono text-zinc-455 uppercase">
-            Live Grid (Last 6 Months)
+            Contributions (Last 6 Months)
           </span>
           {totalContributions > 0 && (
             <span className="text-[9px] font-mono text-emerald-600 font-bold">
