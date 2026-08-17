@@ -106,7 +106,7 @@ export default function ShipmentTracker() {
       <div className="px-5 py-4 border-b border-zinc-100 flex items-center justify-between">
         <div>
           <h3 className="text-xs font-mono uppercase text-zinc-400 tracking-wider">
-            Logistic Analytics
+            Logistics Analytics
           </h3>
           <p className="text-sm font-semibold text-zinc-900 mt-0.5">
             Somani Shipment Tracking Interface
@@ -183,7 +183,7 @@ export default function ShipmentTracker() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search shipping files..."
+                placeholder="Search by ID, origin, or destination..."
                 className="w-full bg-white border border-zinc-200 rounded-xl pl-9 pr-4 py-2 text-xs font-sans text-zinc-800 placeholder-zinc-400 focus:outline-none focus:border-zinc-300"
               />
             </div>
@@ -262,7 +262,7 @@ export default function ShipmentTracker() {
                 ))
               ) : (
                 <div className="text-center py-8 text-xs font-mono text-zinc-400">
-                  No matching files recorded.
+                  No matching shipments found.
                 </div>
               )}
             </div>

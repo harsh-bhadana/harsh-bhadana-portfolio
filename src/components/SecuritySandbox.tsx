@@ -142,7 +142,7 @@ export default function SecuritySandbox() {
           <div className="space-y-4">
             <div>
               <label className="text-[10px] font-mono text-zinc-450 uppercase block mb-1.5">
-                Standard Injection Vectors
+                Sample XSS Payloads
               </label>
               <div className="grid grid-cols-1 gap-1">
                 <button
@@ -170,7 +170,7 @@ export default function SecuritySandbox() {
 
             <div className="space-y-1.5">
               <label className="text-[10px] font-mono text-zinc-455 uppercase block">
-                Source Code Payload
+                Test Payload
               </label>
               <textarea
                 value={payload}
@@ -192,7 +192,7 @@ export default function SecuritySandbox() {
               }`}
             >
               <Play size={12} fill="currentColor" />
-              <span>Verify Security Response</span>
+              <span>Run Security Check</span>
             </button>
           </div>
 
@@ -229,7 +229,7 @@ export default function SecuritySandbox() {
             {attackFired && (
               <div className="mt-4 pt-3.5 border-t border-zinc-100 space-y-2">
                 <span className="text-[10px] uppercase font-bold text-zinc-800 block">
-                  Interpreter Output
+                  Sanitization Output
                 </span>
 
                 {securityOn ? (
@@ -247,11 +247,10 @@ export default function SecuritySandbox() {
                     <ShieldAlert size={14} className="shrink-0 mt-0.5 text-rose-650" />
                     <div className="space-y-1 text-xs">
                       <p className="font-bold text-[10px] text-rose-900">
-                        Sandbox Alert (Vulnerability Allowed):
+                        Unprotected Output (Simulated):
                       </p>
                       <p className="text-[9.5px] text-rose-700 mt-1">
-                        JavaScript string executed directly in sandbox. Cookie parameters
-                        transmitted.
+                        Unescaped script would execute here and could expose session cookies.
                       </p>
                     </div>
                   </div>
