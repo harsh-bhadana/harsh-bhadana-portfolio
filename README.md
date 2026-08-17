@@ -53,7 +53,7 @@ npm run lint
 # Format code files using Prettier
 npm run format
 
-# Verify code files formatting without rewriting
+# Check formatting without rewriting files
 npm run format:check
 
 # Run unit tests via Vitest
@@ -72,6 +72,6 @@ npm run build
 
 - **Git Hooks**: Pre-commit hooks run ESLint and Prettier automatically on all staged changes using `husky` and `lint-staged`.
 - **CI Pipeline**: Every push or Pull Request to the `master` branch runs automated formatting checks, linting, tests, and builds in GitHub Actions.
-- **Error Boundaries**: Component-level error catch bounds are isolated via `<ErrorBoundary />`, and app crashes are captured by `src/app/error.tsx`.
+- **Error Boundaries**: Component-level errors are isolated with `<ErrorBoundary />`, and app crashes are captured by `src/app/error.tsx`.
 
 For a deeper dive into the folder structure and architectural design, see [ARCHITECTURE.md](docs/ARCHITECTURE.md).
