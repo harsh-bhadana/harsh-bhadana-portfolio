@@ -56,94 +56,95 @@ export default function ProjectsCatalog() {
       id: "next-labs",
       title: "NextJS Labs",
       description:
-        "An 18-specimen engineering showcase exploring Next.js 16 and React 19 capabilities—including Server Actions, Partial Prerendering (PPR), Parallel/Intercepting Routes, URL-driven searchParams tables, JWT rotation interceptors, and Edge Runtime RSC.",
+        "A laboratory featuring 40 experimental Next.js 16.5 and React 19.3 specimens across 6 labs—isolating modern rendering strategies, concurrent performance primitives, security boundaries, and browser platform APIs, with a global Cmd+K command palette, catalog filters, and an in-page source viewer.",
       status: "Live Specimen Lab",
       deployUrl: "https://next-labs-one.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/next-labs",
       techStack: [
-        "Next.js 16",
-        "React 19",
+        "Next.js 16.5",
+        "React 19.3",
         "React Compiler",
-        "Tailwind CSS",
+        "Tailwind CSS v4",
         "Framer Motion",
-        "Edge Runtime",
+        "DevTools MCP",
       ],
       features: [
         {
-          name: "Optimistic Kanban Board",
+          name: "Command Palette & Source Viewer",
           description:
-            "Zero-latency drag-and-drop task reordering using React 19's useOptimistic hook with instant rollback triggers on server-side transaction failures.",
-          badge: "useOptimistic",
+            "Global Cmd+K quick-switcher with category filters, catalog filter pills, and collapsible in-page SourceDrawer / ServerSourceDrawer code inspection.",
+          badge: "Cmd+K / RSC",
         },
         {
-          name: "Concurrent Priority Scheduler",
+          name: "On-Demand Cache Invalidation",
           description:
-            "Visualizes CPU main thread scheduling. Defers low-priority rendering via useTransition to keep animations locked at 60fps under heavy filters.",
-          badge: "useTransition",
+            'Surgical cache purging combining "use cache", cacheTag(), cacheLife profiles, and revalidateTag().',
+          badge: "use cache",
         },
         {
-          name: "Streaming Checkout Wizard",
+          name: "PPR Dashboard & Streaming",
           description:
-            "A 4-step progressive wizard eliminating local useState completely by orchestrating useFormStatus and useActionState server hooks.",
-          badge: "useActionState",
-        },
-        {
-          name: "Hybrid Rendering (PPR) Dashboard",
-          description:
-            "Combines instant static page loading with dynamic streamed React Server Component (RSC) chunks as data promises resolve.",
+            "Partial Prerendering paired with streamed React Server Component slots, SSE live push, and token-by-token AI streams.",
           badge: "PPR / Streaming",
         },
         {
-          name: "Granular Directive Caching",
+          name: "Concurrent Priority & Virtualization",
           description:
-            'Explores the experimental "use cache" directive in Next.js to apply granular component-level and fetch-level cache duration profiles.',
-          badge: "use cache",
+            "Visualizes useTransition scheduling, Web Worker offloading, and 50k-row DOM virtualization keeping mounted nodes flat.",
+          badge: "useTransition",
+        },
+        {
+          name: "Offscreen State & Optimistic UI",
+          description:
+            "Preserves draft state in hidden tabs with React 19.3 <Activity> alongside instant useOptimistic mutations and server-action CRUD.",
+          badge: "Activity / useOptimistic",
         },
       ],
       iconType: "beaker",
       launchLabel: "Launch Lab",
-      featuresLabel: "Highlighted Specimens (18 Total Live)",
+      featuresLabel: "Highlighted Specimens (40 Total Across 6 Labs)",
     },
     {
       id: "clicks",
       title: "Clicks — Photography Showcase",
       description:
-        "A minimal, content-first photography gallery featuring an animated toroidal grid slider, smooth Framer Motion transitions, and a distraction-free lightbox.",
+        "A minimal, immersive photography gallery with a toroidal shifting grid (4×3 desktop, 3×4 mobile), blur-to-black shuffle transitions, directional lightbox gestures, and a hardened stealth admin console.",
       status: "Production",
       deployUrl: "https://clicks-nine.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/clicks",
       techStack: [
-        "Next.js 16",
+        "Next.js 16.5",
         "React 19",
         "Tailwind CSS v4",
-        "Framer Motion v12",
+        "Framer Motion",
         "Vercel Blob",
         "Exifr",
+        "Vitest",
       ],
       features: [
         {
-          name: "Toroidal Slide Grid",
+          name: "Toroidal Grid & Blur-to-Black Shuffle",
           description:
-            "A widescreen 4x3 grid that shifts rows, columns, or diagonals every 4 seconds in a seamless toroidal loop.",
-          badge: "Toroidal Loop",
-        },
-        {
-          name: "Diagonal Morphing",
-          description:
-            "Diagonal shifts temporarily morph grid cells into circles and scale them down (~71%, 1/√2) so they glide collision-free.",
-          badge: "Diagonal Shift",
-        },
-        {
-          name: "Pulsating Ambient Glows",
-          description:
-            "Subtle background glows (Purple/Blue, Emerald/Teal, Rose/Amber) that expand during active shifts and fade out when idle.",
+            "Responsive 4×3 / 3×4 grid shifting every 4 seconds with diagonal circle morphing (~71%, 1/√2), multi-stop radial ambient glows, CLICKS intro dissolve, and Pause/Play control.",
           badge: "Framer Motion",
         },
         {
-          name: "Immersive Full-Screen Lightbox",
+          name: "Directional Lightbox & Mobile EXIF",
           description:
-            "A minimal photo overlay stripped of metadata clutter, featuring full-screen imagery, keyboard navigation, and a custom cursor.",
+            "Full-screen high-DPI images with prev/next slide transitions, mobile swipe gestures, floating pill toolbar, Web Share / copy link, and slide-up EXIF sheet with city-level GPS.",
           badge: "Lightbox / UX",
+        },
+        {
+          name: "Hardened Stealth Admin Console",
+          description:
+            "Hash-fragment auth (/admin#<SECRET>) with 404 gating, SHA-256 timingSafeEqual checks, 7-day HMAC HttpOnly cookies, Origin verification, and login rate limiting.",
+          badge: "Security / Auth",
+        },
+        {
+          name: "Safe Uploads & Automated CI",
+          description:
+            "Raster MIME allowlist with magic-byte checks, client-side compression, EXIF extraction, and GitHub Actions CI covering lint, typecheck, Vitest, and audit.",
+          badge: "Blob / CI",
         },
       ],
       iconType: "camera",
@@ -152,47 +153,49 @@ export default function ProjectsCatalog() {
     },
     {
       id: "whatnow",
-      title: "WhatNow — AI Movie & Show Recommendation Engine",
+      title: "WhatNow — AI Content Recommendation Engine",
       description:
-        "A personalized recommendation app built with Next.js (App Router), MongoDB, and Gemini 2.0 Flash—combining collaborative filtering aggregations with structured AI scoring and match rationales.",
+        "A personalized movie, TV, and anime recommendation app built with Next.js 16, React 19, MongoDB, and Gemini (default gemini-3.6-flash)—combining deterministic TMDB discovery, weighted collaborative filtering, 5-state rating signals, and structured AI scoring.",
       status: "Beta",
       deployUrl: "https://whatnow-swart.vercel.app/",
       githubUrl: "https://github.com/harsh-bhadana/whatnow",
       techStack: [
         "Next.js 16",
         "React 19",
-        "Gemini 2.0 Flash",
+        "Gemini 3.6 Flash",
+        "TMDB API",
+        "MongoDB",
+        "Auth.js / NextAuth v5",
+        "Zustand",
+        "Zod",
         "Tailwind CSS v4",
         "Framer Motion",
-        "MongoDB Aggregation",
-        "NextAuth v5",
-        "Zustand",
-        "Docker / CI",
+        "Vitest",
       ],
       features: [
         {
+          name: "Hybrid AI + Collaborative Filtering",
+          description:
+            "Matches taste profiles via weighted MongoDB overlap scoring, then ranks TMDB candidates using configurable Gemini AI scoring and ≤5-word cleverTag badges.",
+          badge: "Gemini / MongoDB",
+        },
+        {
+          name: "5-State Rating Signals",
+          description:
+            "Cleanly separates Loved, Liked, Seen, Not Tonight (Snooze), and Disliked—so browsing details never pollutes your taste profile.",
+          badge: "Signal Design",
+        },
+        {
           name: "Swipe Preference Tuner",
           description:
-            "A mobile-first Framer Motion card-swipe tuner backed by Zustand to quickly calibrate your taste profile.",
+            "Swipe or tap TMDB-verified benchmark titles to calibrate recommendations quickly, with weekly automated benchmark curation.",
           badge: "Framer Motion / Zustand",
         },
         {
-          name: "Collaborative AI Filtering",
+          name: "Region-Aware Streaming & Swapping",
           description:
-            "Analyzes watch history and matches users with similar taste profiles through a MongoDB aggregation pipeline.",
-          badge: "MongoDB Aggregation",
-        },
-        {
-          name: "Automated Benchmark Curation",
-          description:
-            "A weekly Vercel Cron job queries Gemini AI for a high-signal set of benchmark movies to keep recommendations sharp.",
-          badge: "Vercel Cron",
-        },
-        {
-          name: "Dynamic OTT Tagging & Insights",
-          description:
-            "Every recommendation includes AI-generated match rationales and is tagged with streaming availability via JustWatch.",
-          badge: "Gemini / JustWatch",
+            "Auto-detects watch region from browser locale (with IN fallback) and swaps in reserve candidates instantly when dismissing or snoozing cards.",
+          badge: "UX / Localization",
         },
       ],
       iconType: "beaker",
